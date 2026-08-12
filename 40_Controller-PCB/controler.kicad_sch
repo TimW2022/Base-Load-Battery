@@ -1,0 +1,152 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "d9b88f00-f959-42f6-b7a9-5693280ffba2")
+	(paper "A4")
+	(lib_symbols)
+	(sheet
+		(at 36.83 132.08)
+		(size 71.12 44.45)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "47065431-0a5b-4288-abcf-eb98e1ce6c8e")
+		(property "Sheetname" "FET-Inverter-Driver"
+			(at 36.83 131.3684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "FET-Inverter-Driver.kicad_sch"
+			(at 36.83 177.1146 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "controler"
+				(path "/d9b88f00-f959-42f6-b7a9-5693280ffba2"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 36.83 54.61)
+		(size 67.31 48.26)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "8dae671e-88b0-4c5f-8f94-ebebef8b92d5")
+		(property "Sheetname" "ESP8266-Controller"
+			(at 36.83 53.8984 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "ESP8266-D1-mini.kicad_sch"
+			(at 36.83 103.4546 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "controler"
+				(path "/d9b88f00-f959-42f6-b7a9-5693280ffba2"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 119.38 59.69)
+		(size 58.42 31.75)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "e3a38cae-ed58-4471-a49c-0fc4f371ab8a")
+		(property "Sheetname" "Relais-Ouput"
+			(at 119.38 58.9784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Relais-Output.kicad_sch"
+			(at 119.38 92.0246 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "controler"
+				(path "/d9b88f00-f959-42f6-b7a9-5693280ffba2"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

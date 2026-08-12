@@ -1,0 +1,3 @@
+PCB was ordered at https://www.multi-circuit-boards.eu on April-2025.
+Direct KiCad data was used (*.kicad_pcb), 160mm x 100mm, 2-Layer, FR4 1.55mm, 35μm Cu
+Total cost incl shipment ~ 30€
